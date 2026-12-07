@@ -19,7 +19,7 @@ Instructions for AI coding agents in `trajectonomics/agentic-inbox` (`agentic-in
 Save the owner's attention:
 
 - Finish end-to-end: commit, push, PR, independent review, `gh pr merge` when green or told to proceed, and any follow-up steps. Do not stop for small permission questions or end with a list of what is not done yet.
-- When unsure, consult subagents on other models (`claude-sonnet-5-5`, `gemini-4-hydrogen`, `gemini-4-argon`, `deepseek-v4.1-flash`) instead of asking the owner. Pi sessions stay on Rule 7.
+- When unsure, consult subagents on other models (`claude-sonnet-5-5`, `gemini-4-hydrogen`, `gemini-4-argon`, `claude-haiku-5-5`) instead of asking the owner. Pi sessions stay on Rule 7.
 - Check live GitHub state (`gh issue view`, `gh pr view`) and CLI/API schemas before claiming a blocker.
 - Keep owner replies short; lead with what only the owner must do.
 - Record durable lessons in this repository's instructions, never in agent memory.
